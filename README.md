@@ -1,4 +1,4 @@
-## Sumin Kang 🐯
+# Sumin Kang 🐯
 
 **AI Agent · 데이터 엔지니어**
 
@@ -6,14 +6,14 @@
 
 ✉️ kangsumin2ya@gmail.com · 📝 [Blog](https://velog.io/@klaus/posts)
 
-### 🔭 Now
+## 🔭 Now
 - **신한 커리어넥스트 K-뉴딜 아카데미** 수료 (2026.09 – 11) · 🏆 **우수상** — 배달 주문 AI Agent [**ODIGO**](https://github.com/TEAM-ODIGO/delivery-agent-odigo) 팀장
 - Java · Spring Boot로 백엔드 역량 확장 중
 - 관심 분야: LLM 멀티 에이전트, 에이전트 품질 평가, 데이터 파이프라인
 
-### 🚀 Featured Projects
+## 🚀 Featured Projects
 
-#### 🏆 [ODIGO](https://github.com/TEAM-ODIGO/delivery-agent-odigo) — 말 한마디로 주문부터 결제까지, 배달 주문 AI Agent
+### 🏆 [ODIGO](https://github.com/TEAM-ODIGO/delivery-agent-odigo) — 말 한마디로 주문부터 결제까지, 배달 주문 AI Agent
 `2026.09 – 11` · 신한 커리어넥스트 K-뉴딜 아카데미 · 3인 · **팀장** · **우수상**
 - "둘이서 안 매운 걸로 3만원" 같은 한 문장으로 가게·메뉴 추천부터 혜택이 가장 큰 결제수단 선택까지 처리하고, 사용자가 승인해야만 결제
 - **Orchestrator** 개발: 인원·예산·취향·도착 시간 추출, 부족한 정보 되묻기, 추천→장바구니→결제로 이어지는 전체 주문 흐름 관리
@@ -22,7 +22,7 @@
 - 모듈러 모놀리스 구조(모듈 교체 가능한 wiring), 주문·결제 서버 테스트 **약 580개**, GitHub Actions → AWS EC2 자동 배포
 - **Stack** Python · FastAPI · SQLAlchemy · Pydantic · OpenRouter · React · TypeScript · AWS EC2 · GitHub Actions
 
-#### 💼 [FinAgent-SME](TODO-저장소-링크) — 중소기업 B2B 거래 리스크 심사 멀티 에이전트
+### 💼 [FinAgent-SME](TODO-저장소-링크) — 중소기업 B2B 거래 리스크 심사 멀티 에이전트
 `2026.05 – 07` · BDAI PoCaT 금융 AI 포트폴리오 프로그램 · 4인
 - 재무 정보가 부족한 중소기업을 뉴스로 보완해 심사. 재무·산업·뉴스·리스크 4개 에이전트가 분석하고, 등급·한도는 규칙으로, 설명만 LLM이 생성
 - **News Collector Agent** 개발: 금융 뉴스 크롤링 → LLM 3줄 요약 → Risk Event 전달
@@ -31,7 +31,7 @@
 - OpenDart · ECOS · KOSIS 데이터 수집, 신용평가 리포트 8개 항목 구성 설계
 - **Stack** Python · BeautifulSoup · Selenium · LLM API · Langfuse · FastAPI · LangGraph · PostgreSQL
 
-#### 🐳 NFT 고래 분석 및 추천 시스템 — [Pipeline](https://github.com/our-ml-flow/data_pipeline) · [Web](https://github.com/our-ml-flow/streamlit)
+### 🐳 NFT 고래 분석 및 추천 시스템 — [Pipeline](https://github.com/our-ml-flow/data_pipeline) · [Web](https://github.com/our-ml-flow/streamlit)
 `2023.07 – 09` · SK플래닛 T아카데미 ASAC · 3인
 - 매일 쌓이는 NFT 거래 데이터로 추천을 자동 갱신하는 MLOps 시스템. 데이터 파이프라인 설계·구축·배포, Streamlit 대시보드 담당
 - Prefect로 일일 수집·전처리, 주간 모델 재학습 자동화 · Docker + GitHub Actions로 GCP VM 자동 배포
@@ -39,7 +39,7 @@
 - 지갑 없는 신규 사용자 Cold Start를 선호 NFT 3개 기반 가상 지갑으로 해결
 - **Stack** Python · PostgreSQL · Prefect · Docker · GitHub Actions · GCP · FastAPI · Streamlit · MLflow
 
-#### 🌐 [O-RAN SC AI/ML Framework](https://github.com/o-ran-sc) — 오픈소스 기여
+### 🌐 [O-RAN SC AI/ML Framework](https://github.com/o-ran-sc) — 오픈소스 기여
 `2025.07 – 11` · 오픈소스 컨트리뷰션 아카데미
 - Kubeflow 학습 파이프라인 개선 참여 · Gerrit · Jira 기반 리뷰/이슈 협업
 
@@ -52,7 +52,7 @@
 
 </details>
 
-### 🛠️ Tech Stack
+## 🛠️ Tech Stack
 | 분야 | 기술 |
 | --- | --- |
 | LLM · Agent | LLM API · OpenRouter · Langfuse · LangGraph |
@@ -62,7 +62,7 @@
 | Backend (학습 중) | Java · Spring Boot |
 | Collaboration | Git · GitHub · Gerrit · Jira |
 
-### 🎓 Education & Experience
+## 🎓 Education & Experience
 | 기간 | 내용 |
 | --- | --- |
 | `2026.09 – 11` | **신한 커리어넥스트 K-뉴딜 아카데미** · 🏆 우수상 |
@@ -72,7 +72,7 @@
 | `2022.06 – 12` | **건국대학교 자동차 지능 연구실** 인턴 · 학부연구생 |
 | `2018.03 – 2023.02` | **세종대학교** 전자정보통신공학과 졸업 |
 
-### 🪪 Certificates
+## 🪪 Certificates
 **OPIc IH** `2026.05` · **SQLD** `2025.06` · **ADsP** `2023.03`
 
 
